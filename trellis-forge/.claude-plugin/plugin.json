@@ -1,0 +1,8 @@
+{
+  "name": "trellis-forge",
+  "version": "0.1.0",
+  "description": "Personal toolkit for AI 3D assets (TRELLIS, SAM 3D) and XR/mobile games (Unity-first): asset pipeline with critic loop, platform budgets, crew sub-agents, autoresearch-style overnight tuning.",
+  "author": { "name": "skkkumar" },
+  "license": "MIT",
+  "keywords": ["3d", "trellis", "sam3d", "vr", "xr", "unity", "godot", "unreal", "autoresearch"]
+}

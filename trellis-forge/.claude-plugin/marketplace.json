@@ -1,0 +1,8 @@
+{
+  "name": "trellis-forge-local",
+  "description": "Personal marketplace for the trellis-forge plugin",
+  "owner": { "name": "skkkumar" },
+  "plugins": [
+    { "name": "trellis-forge", "source": "./", "description": "AI 3D assets + XR/mobile game toolkit", "version": "0.1.0" }
+  ]
+}
