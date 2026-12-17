@@ -104,11 +104,15 @@ Simplicity criterion from Karpathy carries over: a tiny gain that adds ugly comp
 ## 5. Decisions (2026-12-17)
 
 1. **Engine**: Unity 6 by default (only engine reaching Quest, PCVR, Vision Pro and mobile from one project);
-   Godot for fast prototypes; Unreal only for PCVR-only high-fidelity work. See `trellis-forge/skills/engine-selection`.
-2. **Platforms**: Quest + PCVR now, Vision Pro and mobile later. Budgets in `trellis-forge/skills/platform-budgets/budgets.json`.
+   Godot for fast prototypes; Unreal only for PCVR-only high-fidelity work. See `skkkumar/trellis-forge` → `skills/engine-selection`.
+2. **Platforms**: Quest + PCVR now, Vision Pro and mobile later. Budgets in `skkkumar/trellis-forge` → `skills/platform-budgets/budgets.json`.
 3. **GPU**: Finland PC, used from India over Tailscale/SSH or Claude Remote Control; headset/phone/Mac testing stays local.
-   Containerise so it can move to an Indian GPU later. See `trellis-forge/skills/gpu-remote`.
+   Containerise so it can move to an Indian GPU later. See `skkkumar/trellis-forge` → `skills/gpu-remote`.
 4. **Generators**: TRELLIS for invented objects, SAM 3D (Objects/Body) for real objects and people.
-5. **Packaging**: personal plugin `trellis-forge/`, installed at user scope.
+5. **Packaging**: personal plugin, moved to its own private repo **skkkumar/trellis-forge**, installed at user scope.
 6. **Superpowers vs Agent Skills**: Superpowers is the installed process backbone; Agent Skills is not installed
    (overlaps Superpowers, web-focused); its quality-gate and doubt ideas are folded into trellis-forge.
+7. **gamedev-skills/awesome-gamedev-agent-skills** (added later): installed per part (unity, godot, disciplines,
+   genres, workflows) for engine and game-craft detail. It has no XR coverage and only 2D-oriented asset generation,
+   so trellis-forge keeps XR (`xr-essentials`), 3D generation and platform budgets; its Game Loop is used for quick
+   flat/mobile prototypes, Superpowers for real project features.
