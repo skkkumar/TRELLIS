@@ -16,7 +16,7 @@ A VR short film for Meta Quest. About 15 minutes. Seated.
 
 | Character | What we see | Voice |
 |---|---|---|
-| **KANNA** (you) | Your own small hands, in two scenes | Heard only as an adult, and as short breaths and giggles when small |
+| **KANNA** (you) | Your own small hands, in two scenes | Breaths and giggles when small, one sharp line at 16, and the ending as an adult |
 | **APPA** | Hands, legs, back, shadow, the top of his head | Warm, teasing, slows with age. 30 to 57 |
 | **AMMA** | Feet, sari hem, hands, back | Quick, dry, hums while working |
 | **MEENA** | A shape at the gate | A girl of 16. One line |
