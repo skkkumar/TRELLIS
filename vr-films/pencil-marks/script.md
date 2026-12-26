@@ -271,7 +271,7 @@ I have a bicycle.
 **MOM**
 The milk!
 
-*Her hand shoots in and turns the knob. Too late: it hisses over. Then, unexpectedly, DAD DAD holds up one solemn finger.*
+*Her hand shoots in and turns the knob. Too late: it hisses over. Then, unexpectedly, DAD holds up one solemn finger.*
 
 **DAD**
 House rule.
