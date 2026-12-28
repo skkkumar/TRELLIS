@@ -63,8 +63,8 @@ def apply(rig, c):
 
         lids, wide, sq = g("lids_" + n), g("wide_" + n), g("squint_" + n)
         # margin elevation in degrees; the two lids meet slightly below centre
-        upper = 33 + 19 * wide - 9 * max(smile, 0)
-        lower = -37 - 10 * wide + 22 * sq + 19 * max(smile, 0)
+        upper = 39 + 16 * wide - 6 * max(smile, 0)
+        lower = -37 - 10 * wide + 22 * sq + 15 * max(smile, 0)
         meet = -8 + 10 * max(smile, 0)
         upper = upper + (meet - upper) * lids
         lower = lower + (meet - lower) * max(lids, 0.0)
